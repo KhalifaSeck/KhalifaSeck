@@ -35,7 +35,7 @@ name:       Khalifa Ababacar Seck
 role:       Data Engineer · Analytics Engineer · Data Analyst
 education:  Master's in Computer Science — University of Sherbrooke (2025 – 2026)
 languages:  French · English · Wolof
-location:   Quebec, CANADA  (originally from Diourbel, Senegal)
+location:   Quebec, CANADA  (originally from Dakar, Senegal)
 focus:      Modern data platforms · Real-time streaming · AI-powered analytics
 ```
 
